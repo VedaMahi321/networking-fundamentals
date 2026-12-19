@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "networking-fundamentals: CCNA routing and switching as tested code: subnetting/VLSM, longest-prefix match, OSPF SPF, STP, ACLs (Python + MATLAB)"
+authors:
+  - family-names: Mohanarangan
+    given-names: Veda Prakash
+    affiliation: "National Institute of Technology Karnataka, Surathkal"
+    orcid: "https://orcid.org/0000-0003-1313-5097"
+license: MIT
+repository-code: "https://github.com/VedaMahi321/networking-fundamentals"
+version: 1.0.0
+keywords:
+  - "networking"
+  - "OSPF"
+  - "subnetting"
+  - "STP"

@@ -1,6 +1,6 @@
 # networking-fundamentals
 
-![checks](https://github.com/VedaMahi321/networking-fundamentals/actions/workflows/checks.yml/badge.svg)
+![checks](https://github.com/VedaMahi321/networking-fundamentals/actions/workflows/checks.yml/badge.svg) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25416843.svg)](https://doi.org/10.5281/zenodo.25416843)
 
 The routing and switching ideas from the CCNA syllabus, written as small programs and tested
 against independent references (Python's `ipaddress`, a Floyd-Warshall solver, worked textbook
